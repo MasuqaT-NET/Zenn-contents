@@ -3,6 +3,6 @@
 # ※ページ参照には curl 等ではなく `cosense browsePage <url>` を使用すること
 title: "ダンドリとしてのプロジェクトマネジメント"
 summary: "プロダクト開発のエンジニア（特に Individual Contributor）に向けた、「段取り」という視点からの個人でのプロジェクトマネジメント入門。AI で実装が速くなっても縮まらないリードタイムを、待ち時間と手戻りを減らす「ダンドリ」で縮める実践的な考え方を説明します。"
-topics: ["プロジェクトマネジメント", "プロジェクト管理", "pm", "projectmanagement"]
+topics: ["プロダクト開発", "プロジェクトマネジメント", "プロジェクト管理", "pm", "projectmanagement"]
 published: true
 price: 0
