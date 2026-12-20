@@ -2,7 +2,7 @@
 # https://scrapbox.io/la-ekstera-cerbo/Post.%E3%83%80%E3%83%B3%E3%83%89%E3%83%AA%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%80%8AProject_Management_as_Dandori%E3%80%8B
 # ※ページ参照には curl 等ではなく `cosense browsePage <url>` を使用すること
 title: "ダンドリとしてのプロジェクトマネジメント"
-summary: "自社プロダクト開発のエンジニアに向けたプロジェクトマネジメント入門。AI で実装が速くなっても縮まらないリードタイムを、待ち時間と手戻りを減らす「ダンドリ」で縮める実践的な考え方を整理します。"
-topics: ["プロジェクトマネジメント", "pm", "product"]
+summary: "プロダクト開発のエンジニア（特に Individual Contributor）に向けた、「段取り」という視点からの個人でのプロジェクトマネジメント入門。AI で実装が速くなっても縮まらないリードタイムを、待ち時間と手戻りを減らす「ダンドリ」で縮める実践的な考え方を説明します。"
+topics: ["プロジェクトマネジメント", "プロジェクト管理", "pm", "projectmanagement"]
 published: false
 price: 0
