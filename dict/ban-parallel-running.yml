@@ -1,0 +1,12 @@
+id: ban-parallel-running
+description: |
+  開発と運用の業務を同じチームで行う文脈において、複数業務の同時進行を指す「並走」は AI 臭が強いため使用を禁止します。
+  「並行」「同時進行」「掛け持ち」など、状況に即した表現に言い換えてください。
+expected: 並行
+patterns:
+  - 並走
+tags:
+  - ai-writing
+specs:
+  - from: 並走による詰まりを防ぐ
+    to: 並行による詰まりを防ぐ
